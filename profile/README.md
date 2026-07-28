@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="760" alt="ELLIS Institute Tübingen" src="https://raw.githubusercontent.com/aisa-group/.github/main/profile/assets/ellis-institute-tuebingen-logo.webp">
+  <img width="100%" alt="ELLIS Institute Tübingen" src="https://raw.githubusercontent.com/aisa-group/.github/main/profile/assets/ellis-institute-tuebingen-header.webp">
 </p>
 
 <h1 align="center">AI Safety and Alignment Group</h1>
