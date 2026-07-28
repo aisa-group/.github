@@ -1,8 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aisa-group/.github/main/profile/assets/hero-dark.svg">
-    <img width="100%" alt="Abstract alignment and evaluation motif" src="https://raw.githubusercontent.com/aisa-group/.github/main/profile/assets/hero-light.svg">
-  </picture>
+  <img width="760" alt="ELLIS Institute Tübingen" src="https://raw.githubusercontent.com/aisa-group/.github/main/profile/assets/ellis-institute-tuebingen-logo.webp">
 </p>
 
 <h1 align="center">AI Safety and Alignment Group</h1>
