@@ -31,7 +31,7 @@ We develop algorithmic approaches to reduce harms from increasingly capable gene
 | [InferenceBench](https://github.com/aisa-group/InferenceBench) | [arXiv](https://arxiv.org/abs/2607.20468) | [Trajectories](https://huggingface.co/datasets/aisa-group/InferenceBench-Trajectories) | [inferencebench.ai](https://inferencebench.ai/) |
 | [Instrumental Choices](https://github.com/aisa-group/Instrumental-Choices) | [arXiv](https://arxiv.org/abs/2605.06490) | [Agent traces](https://huggingface.co/datasets/aisa-group/instrumental-choices-agent-traces) | [instrumentalchoices.com](https://instrumentalchoices.com/) |
 | [Evaluation awareness](https://github.com/aisa-group/decomposing-eval-awareness) | [arXiv](https://arxiv.org/abs/2605.23055) | [EvalAwareBench](https://huggingface.co/datasets/aisa-group/EvalAwareBench) | — |
-| [Skill-Inject](https://github.com/aisa-group/skill-inject) | [arXiv](https://arxiv.org/abs/2602.20156) | — | — |
+| [Skill-Inject](https://github.com/aisa-group/skill-inject) | [arXiv](https://arxiv.org/abs/2602.20156) | — | [skill-inject.com](https://www.skill-inject.com/) |
 | [Prompt injection in agent skills](https://github.com/aisa-group/promptinject-agent-skills) | [arXiv](https://arxiv.org/abs/2510.26328) | — | — |
 | [QuantSightBench](https://github.com/aisa-group/quantsightbench) | [arXiv](https://arxiv.org/abs/2604.15859) | — | [quantsightbench.com](https://quantsightbench.com/) |
 
